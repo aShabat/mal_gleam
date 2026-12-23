@@ -1,19 +1,19 @@
 import gleam/io
 import in
 
-fn read(in: String) -> String {
+fn read(in: t) -> t {
   in
 }
 
-fn eval(in: String) -> String {
+fn eval(in: t) -> t {
   in
 }
 
-fn print(in: String) -> String {
+fn print(in: t) -> t {
   in
 }
 
-fn rep(line: String) -> String {
+fn rep(line: t) -> t {
   line |> read |> eval |> print
 }
 
@@ -21,7 +21,6 @@ fn main_loop() {
   io.print("user> ")
   case in.read_line() {
     Ok(line) -> {
-      echo line
       line |> rep |> io.print
       main_loop()
     }
