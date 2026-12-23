@@ -1,2 +1,2 @@
 #!/usr/bin/env bash
-exec gleam -m ${STEP:-stepA_mal} "${@}"
+exec gleam run -m ${STEP:-stepA_mal} "${@}"
